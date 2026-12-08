@@ -122,9 +122,8 @@ Includes Phase 1 products. Annex 2 gives no fixed development timeline for these
   - [Project team](https://github.com/iho-ohi/S130PT)
 - **S-201** Aids to Navigation Information (Ed. 2.0.0). [IALA revision discussions](https://github.com/IALA-IGO/S-201_AtoN-Information)
 - **S-211** Port Call Message Format. [IALA product page](https://www.iala.int/technical/data-modelling/iala-s-200-development-status/s-211/).
-- **S-421** Route Plan (Ed. 1.0.0).
-  - [IEC publication](https://webstore.iec.ch/en/publication/32931)
-  - [Community Java implementation](https://github.com/ChristianDenker/s421)
+- **S-421** Route Plan (Ed. 1.0.0). [IEC publication](https://webstore.iec.ch/en/publication/32931)
+
 
 ## Viewers
 
