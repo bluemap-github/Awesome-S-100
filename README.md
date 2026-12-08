@@ -5,6 +5,7 @@
 ## Contents
 
 - [Start here](#start-here)
+- [Strategy and implementation roadmap](#strategy-and-implementation-roadmap)
 - [Product specifications](#product-specifications)
 - [Feature and portrayal catalogues](#feature-and-portrayal-catalogues)
 - [Tools and test data](#tools-and-test-data)
@@ -15,6 +16,16 @@
 - [S-100 Universal Hydrographic Data Model](https://iho.int/en/s-100-universal-hydrographic-data-model) - Start with the common framework for describing, encoding and portraying hydrographic data.
 - [IHO product specification directory](https://iho.int/en/s-100-based-product-specifications) - Find a product by its identifier or subject, and see which organization maintains its series.
 - [IHO GI Registry](https://registry.iho.int/) - Open a product's edition record to find its specification, catalogues and associated files.
+
+## Strategy and implementation roadmap
+
+| Practical question | Where to look |
+| --- | --- |
+| What is the IHO working towards over the next six years? | [IHO Strategic Plan 2027–2032 and annual Work Programme](https://iho.int/en/iho-sp-wp). Start with the short overview for the six-year goals, then use the annual programme to see which activities the IHO has assigned for a given year. |
+| Which products come first, and how can producers supply both S-57 and S-101 ENCs during the transition? | [S-100 Implementation Roadmap 2020–2030](https://iho.int/en/s-100-implementation-strategy). Open Annex 2 for the implementation phases, timelines and parallel chart production options. |
+| How can I follow upcoming changes to an individual product? | [S-101 Project Team documents](https://iho.int/en/basic-pt-documents-4). The work plan and cumulative actions show what the team is working on. The same page links to feature catalogue, portrayal and validation issues. |
+
+In the [July 2025 edition of Annex 2](https://iho.int/uploads/user/About%20IHO/Council/S-100_ImplementationStrategy/S-100%20Roadmap_Annex_2_v5.0_July2025.pdf), Phase 1 prioritizes route monitoring. It brings together S-101 charts, S-102 bathymetry, S-104 water levels, S-111 currents, S-124 navigational warnings and S-129 under-keel clearance management. Phase 2 turns to route planning, including protected areas (S-122) and harbour infrastructure (S-131). Use the roadmap to understand priorities and the Registry below to check which editions have been published.
 
 ## Product specifications
 
@@ -64,7 +75,6 @@ For S-101 Edition 1.2.0, the Registry explicitly pairs PC 1.2.3 with FC 1.2.3. F
 ## Working groups, meetings and further reading
 
 - [IHO Meetings and Events Calendar](https://iho.int/en/iho-meetings-and-events-calendar) - Find meeting dates and follow the relevant working group or project team.
-- [IHO S-100 Implementation Strategy](https://iho.int/en/s-100-implementation-strategy) - Read the implementation roadmap and the guidance on parallel S-57 and S-101 production.
 - [IHO S-97 and related publications](https://iho.int/en/s-100-based-product-specifications) - Consult S-97 when developing a product specification and S-98 for interoperability in navigational systems.
 - [IEC 63173-2 (SECOM)](https://webstore.iec.ch/en/publication/64543) - Reference for secure exchange and communication of maritime information.
 
