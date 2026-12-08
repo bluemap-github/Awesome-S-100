@@ -1,184 +1,73 @@
 # Awesome S-100 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of resources for the IHO S-100 Universal Hydrographic Data Model and its family of product specifications.
-
-S-100 is the IHO's framework for next-generation digital maritime standards — the foundation for ECDIS, e-Navigation, and interoperable hydrographic data exchange.
+> A curated guide to IHO S-100 product specifications, feature and portrayal catalogues, implementation tools, and test data.
 
 ## Contents
 
-- [Start Here](#start-here)
-- [The S-100 Standard](#the-s-100-standard)
-- [Product Specifications](#product-specifications)
-- [Governance & Working Groups](#governance--working-groups)
-- [Meetings & Schedule](#meetings--schedule)
-- [Registries & Catalogues](#registries--catalogues)
-- [Tools & Software](#tools--software)
-- [Test Data & Samples](#test-data--samples)
-- [Related Standards](#related-standards)
-- [Learning Resources](#learning-resources)
+- [Start here](#start-here)
+- [Product specifications](#product-specifications)
+- [Feature and portrayal catalogues](#feature-and-portrayal-catalogues)
+- [Tools and test data](#tools-and-test-data)
+- [Working groups, meetings and further reading](#working-groups-meetings-and-further-reading)
 
----
+## Start here
 
-## Start Here
+- [S-100 Universal Hydrographic Data Model](https://iho.int/en/s-100-universal-hydrographic-data-model) - Start with the common framework for describing, encoding and portraying hydrographic data.
+- [IHO product specification directory](https://iho.int/en/s-100-based-product-specifications) - Find a product by its identifier or subject, and see which organization maintains its series.
+- [IHO GI Registry](https://registry.iho.int/) - Open a product's edition record to find its specification, catalogues and associated files.
 
-New to S-100? Read these five resources in order.
+## Product specifications
 
-- [S-100 Edition 5.2.0](https://iho.int/en/s-100-universal-hydrographic-data-model) — The foundation document. Part 1 (General) and Part 2 (Data Model) give the conceptual framework everything else builds on.
-- [IHO GI Registry](https://registry.iho.int/) — The authoritative catalogue of all S-100 product specifications, feature concepts, and portrayal items. When in doubt, start here.
-- [IHO S-100 Working Group (S-100WG)](https://iho.int/en/s-100wg) — Tracks active development across the specification family. The meeting reports give the clearest current picture of what is being built.
-- [IALA S-100 Resources](https://www.iala-aism.org/technical/data-modelling/) — IALA's S-100-based product specifications (S-125, S-126, S-201, S-211) and guidance for Aids to Navigation.
-- [IMO e-Navigation Strategy](https://www.imo.org/en/OurWork/Safety/Pages/eNavigation.aspx) — Understanding why Phase 1 S-100 products (S-101, S-102, S-104, S-111, S-124, S-129) became operationally required in 2026 requires this background.
+Selected published editions in the [IHO Document Register](https://registry.iho.int/document/list.do), checked on 8 December 2026. For the catalogue files associated with a particular edition, use the edition records below.
 
----
+| Product | Subject | Published edition |
+| --- | --- | --- |
+| S-101 | Electronic Navigational Chart | 2.1.0 |
+| S-102 | Bathymetric Surface | 3.0.0 |
+| S-104 | Water Level Information for Surface Navigation | 2.0.0 |
+| S-111 | Surface Currents | 2.0.0 |
+| S-121 | Maritime Limits and Boundaries | 1.0.0 |
+| S-122 | Marine Protected Areas | 2.0.0 |
+| S-123 | Marine Radio Services | 2.0.0 |
+| S-124 | Navigational Warnings | 2.0.0 |
+| S-125 | Marine Aids to Navigation | 1.0.0 |
+| S-127 | Marine Traffic Management | 2.0.0 |
+| S-128 | Catalogue of Nautical Products | 2.0.0 |
+| S-129 | Under Keel Clearance Management | 2.0.0 |
+| S-130 | Polygonal Demarcations of Global Sea Areas | 2.0.0 |
+| S-131 | Marine Harbour Infrastructure | 2.0.0 |
+| S-201 | Aids to Navigation Information | 2.0.0 |
+| S-421 | Route Plan | 1.0.0 |
 
-## The S-100 Standard
+The [IHO product directory](https://iho.int/en/s-100-based-product-specifications) also lists S-126 (Marine Physical Environment) and S-211 (Port Call Message Format).
 
-- [S-100 Universal Hydrographic Data Model](https://iho.int/en/s-100-universal-hydrographic-data-model) — Current edition: 5.2.0. Defines the data model, registry framework, metadata, portrayal, and encoding rules used by all S-100-based product specifications.
-- [S-97 IHO Portrayal Register](https://registry.iho.int/) — Register of portrayal concepts shared across product specifications.
-- [IHO Publications](https://iho.int/en/standards-and-specifications) — Complete list of IHO standards and specifications in force.
+## Feature and portrayal catalogues
 
----
+A Feature Catalogue (FC) defines the features, attributes and relationships a product can encode. A Portrayal Catalogue (PC) supplies the rules and resources for displaying the data. Select a product specification edition, follow its source link, and use the **Feature Catalogue** and **Portrayal Catalogue** rows to download the corresponding files.
 
-## Product Specifications
+| Product | Specification edition | S-100 edition used | FC edition | PC edition | Official source |
+| --- | --- | --- | --- | --- | --- |
+| S-101 | 2.1.0 | 5.2.0 | 2.1.0 | 2.1.0 | [Edition record and signed catalogues](https://registry.iho.int/testbed/view.do?category=product_ID&domainS=ALL&idx=234&product_ID=S-101&statusS=ALL) |
+| S-101 | 2.0.0 | 5.2.0 | 2.0.0 | 2.0.0 | [Edition record and signed catalogues](https://registry.iho.int/productspec/view.do?category=product_ID&domainS=ALL&idx=214&product_ID=S-101&statusS=5) |
+| S-101 | 1.2.0 | 5.1.0 | 1.2.3 | 1.2.3 | [Implementation and testing edition](https://registry.iho.int/productspec/view.do?idx=203) |
+| S-124 | 2.0.0 | 5.2.0 | 2.0.0 | 2.0.0 | [Edition record and signed catalogues](https://registry.iho.int/productspec/view.do?category=product_ID&domainS=ALL&idx=218&product_ID=S-124&statusS=5) |
 
-> Last verified: 2026-07-24. Authoritative current versions are always the [IHO GI Registry](https://registry.iho.int/).
->
-> **Status legend:** 🟢 Operational · 🟡 Testing · 🔵 Under Development · ⚪ Proposed · ⚫ Withdrawn
+For S-101 Edition 1.2.0, the Registry explicitly pairs PC 1.2.3 with FC 1.2.3. For other products, the [IHO implementation resource table](https://iho-ohi.github.io/S100Resources/) provides a starting point for locating edition records.
 
-### Navigation
+## Tools and test data
 
-| ID | Title | Body | Edition | Status | Links |
-|---|---|---|---|---|---|
-| S-101 | Electronic Navigational Chart | ENCWG | 2.0.0 | 🟢 Operational | [IHO](https://iho.int/en/s-101-electronic-navigational-chart) |
-| S-102 | Bathymetric Surface | S-102PT | 3.0.0 | 🟢 Operational | [IHO](https://iho.int/en/s-102-bathymetric-surface) |
-| S-104 | Water Level Information for Surface Navigation | NIPWG | 2.0.0 | 🟢 Operational | [IHO](https://iho.int/en/s-104) |
-| S-111 | Surface Currents | NIPWG | 2.0.0 | 🟢 Operational | [IHO](https://iho.int/en/s-111) |
-| S-129 | Under Keel Clearance Management (UKC) | ENCWG | 1.0.0 | 🟢 Operational | [IHO](https://iho.int/en/s-129) |
+- [NOAA s100py](https://github.com/noaa-ocs-s100/s100py) - Python utilities with worked examples for creating S-102, S-104 and S-111 HDF5 datasets.
+- GDAL product drivers - Check the [S-102](https://gdal.org/en/stable/drivers/raster/s102.html), [S-104](https://gdal.org/en/stable/drivers/raster/s104.html) and [S-111](https://gdal.org/en/stable/drivers/raster/s111.html) driver pages for supported editions and operations.
+- [IHO S-100 Resources](https://iho-ohi.github.io/S100Resources/) - Use **Product Software Support** to compare viewers and production tools, and **Test Datasets** to locate samples by product.
+- [IHO standards and publications](https://iho.int/iho-publications) - Look up S-158 for validation checks and S-164 for S-100 ECDIS test data. Check the product and edition a test covers before using it.
 
-### Nautical Publications & Information
+## Working groups, meetings and further reading
 
-| ID | Title | Body | Edition | Status | Links |
-|---|---|---|---|---|---|
-| S-122 | Marine Protected Areas | S-122PT | — | 🔵 Under Development | [IHO](https://iho.int/en/s-122) |
-| S-123 | Marine Radio Services | NIPWG | — | 🟡 Testing | [IHO](https://iho.int/en/s-123) |
-| S-124 | Navigational Warnings | NIPWG | 1.0.0 | 🟢 Operational | [IHO](https://iho.int/en/s-124) |
-| S-127 | Marine Traffic Management | NIPWG | — | 🔵 Under Development | [IHO](https://iho.int/en/s-127) |
-| S-128 | Catalogue of Nautical Products | ENCWG | 1.0.0 | 🟢 Operational | [IHO](https://iho.int/en/s-128) |
-| S-131 | Marine Harbour Infrastructure | ENCWG | — | 🔵 Under Development | [IHO](https://iho.int/en/s-131) |
-
-### Aids to Navigation
-
-| ID | Title | Body | Edition | Status | Links |
-|---|---|---|---|---|---|
-| S-125 | Marine Aids to Navigation (Information) | IALA/IHO | 1.0.0 | 🟢 Operational | [IALA](https://www.iala-aism.org/technical/data-modelling/) |
-| S-126 | Marine Radio Aids to Navigation | IALA | — | 🔵 Under Development | [IALA](https://www.iala-aism.org/technical/data-modelling/) |
-| S-201 | Aids to Navigation Information | IALA | 0.0.5 | 🟡 Testing | [IALA](https://www.iala-aism.org/technical/data-modelling/) |
-| S-211 | Port Call Message Format | IALA | — | 🔵 Under Development | [IALA](https://www.iala-aism.org/technical/data-modelling/) |
-
-### Limits & Boundaries
-
-| ID | Title | Body | Edition | Status | Links |
-|---|---|---|---|---|---|
-| S-121 | Maritime Limits and Boundaries | ENCWG | 1.0.0 | 🟡 Testing | [IHO](https://iho.int/en/s-121) |
-| S-130 | Work in Progress | — | — | 🔵 Under Development | — |
-
-### Route & Voyage
-
-| ID | Title | Body | Edition | Status | Links |
-|---|---|---|---|---|---|
-| S-421 | Route Plan | NIPWG | — | 🔵 Under Development | [IHO](https://iho.int/en/s-421) |
-
-### Testing & Support
-
-| ID | Title | Body | Edition | Status | Links |
-|---|---|---|---|---|---|
-| S-98 | IHO Encoding Guide for ECDIS | IHO | 2.0.0 | 🟢 Operational | [IHO](https://iho.int/en/s-98) |
-| S-158 | Ports and Waterways | IHO | 1.0.0 | 🟡 Testing | [IHO](https://iho.int/en/s-158) |
-| S-164 | IHO Test Data Sets for ECDIS | IHO | 4.0.0 | 🟢 Operational | [IHO](https://iho.int/en/s-164) |
-
----
-
-## Governance & Working Groups
-
-| Body | Scope | Supervises |
-|---|---|---|
-| [HSSC](https://iho.int/en/hssc) | IHO Hydrographic Services and Standards Committee — top-level governance | All S-100 WGs |
-| [S-100WG](https://iho.int/en/s-100wg) | Maintains the S-100 framework itself; coordinates across product spec WGs | S-100 Ed. 5.x |
-| [ENCWG](https://iho.int/en/enc-working-group) | ENC products | S-101, S-102, S-121, S-128, S-129, S-131 |
-| [NIPWG](https://iho.int/en/nipwg) | Nautical Information Products | S-104, S-111, S-123, S-124, S-127, S-421 |
-| [IALA ENAV](https://www.iala-aism.org/committees/enav/) | AtoN and e-Navigation | S-125, S-126, S-201, S-211 |
-| [IMO NCSR](https://www.imo.org/en/MediaCentre/MeetingSummaries/Pages/NCSR.aspx) | Navigation, Communications and Search and Rescue — endorses Phase adoption | Phase 1 rollout |
-
----
-
-## Meetings & Schedule
-
-Rather than listing individual meeting dates (which rot quickly), this section points to each body's official schedule page and notes the typical cadence.
-
-| Body | Cadence | Official Schedule |
-|---|---|---|
-| HSSC | Annual (typically Q4) | [HSSC meetings](https://iho.int/en/hssc-meetings) |
-| S-100WG | 2–3 times per year | [S-100WG meetings](https://iho.int/en/s-100wg-meetings) |
-| NIPWG | 2 times per year | [NIPWG meetings](https://iho.int/en/nipwg-meetings) |
-| ENCWG | 2 times per year | [ENCWG meetings](https://iho.int/en/encwg-meetings) |
-| IALA ENAV | 2 times per year | [ENAV meetings](https://www.iala-aism.org/committees/enav/) |
-
----
-
-## Registries & Catalogues
-
-- [IHO GI Registry](https://registry.iho.int/) — Central registry for S-100 concepts, features, attributes, and portrayal items. The canonical source for FC and PC content.
-- [IHO GI Registry API](https://registry.iho.int/api) — REST API for programmatic access to register contents.
-- [S-100 Feature Catalogues](https://registry.iho.int/) — Per-specification FCs are linked from each product spec's GI Registry entry.
-- [S-100 Portrayal Catalogues](https://registry.iho.int/) — Per-specification PCs, also accessible via the GI Registry.
-
----
-
-## Tools & Software
-
-### Open Source
-
-- [s100py](https://github.com/noaa-ocs-hydrography/s100py) — Python library for reading and writing S-100 HDF5-based product files (S-102, S-104, S-111).
-- [GDAL](https://gdal.org/) — Geospatial Data Abstraction Library with S-100 drivers for S-101, S-102, and related formats.
-- [OpenCPN](https://opencpn.org/) — Open-source chart plotter with S-63/S-101 display capability.
-
-### Commercial
-
-- [CARIS BATHY DataBASE](https://teledynecaris.com/) — Hydrographic data management with S-100 export support.
-- [SevenCs Karta](https://www.sevencs.com/) — ENC production and S-101 toolchain.
-- [Metis ECDIS](https://www.metisnavigation.com/) — ECDIS system with S-100 Phase 1 support.
-
-### Validation & Testing
-
-- [S-100 Validation Tool](https://iho.int/en/s-100-validation) — IHO reference validator for S-100 exchange sets.
-
----
-
-## Test Data & Samples
-
-- [S-164 IHO Test Data Sets for ECDIS](https://iho.int/en/s-164) — Official test datasets for ECDIS type approval; includes S-101 and S-57 samples.
-- [IHO S-100 Exchange Set Samples](https://iho.int/en/s-100-samples) — Sample exchange sets for product specification development and testing.
-
----
-
-## Related Standards
-
-- [IEC 63173-2 (SECOM)](https://www.iec.ch/) — IEC standard for secure communication of S-100 data (encryption and authentication layer over S-100 exchange sets).
-- [IALA G1143](https://www.iala-aism.org/product/guideline-g1143/) — IALA guideline for implementing S-100-based product specifications.
-- [ISO 19100 series](https://www.iso.org/committee/54904.html) — ISO/TC211 geographic information standards that underpin S-100's data model.
-- [IMO e-Navigation Strategy Implementation Plan](https://www.imo.org/en/OurWork/Safety/Pages/eNavigation.aspx) — Strategic framework that drove the development of Phase 1 S-100 products.
-- [ITU-R M.1371](https://www.itu.int/rec/R-REC-M.1371/) — AIS technical standard, relevant for S-211 Port Call integration.
-
----
-
-## Learning Resources
-
-- [IHO S-100 Seminars](https://iho.int/en/s-100-seminars) — IHO-hosted seminars on S-100 implementation; recordings and presentations available.
-- [IALA S-100 Training Materials](https://www.iala-aism.org/technical/data-modelling/) — Introductory and technical training for AtoN-related S-100 specifications.
-- [IHO Hydrographic Commission on Antarctica (HCA) S-100 Guidance](https://iho.int/en/hca) — Practical implementation guidance from regional commissions.
-
----
+- [IHO Meetings and Events Calendar](https://iho.int/en/iho-meetings-and-events-calendar) - Find meeting dates and follow the relevant working group or project team.
+- [IHO S-100 Implementation Strategy](https://iho.int/en/s-100-implementation-strategy) - Read the implementation roadmap and the guidance on parallel S-57 and S-101 production.
+- [IHO S-97 and related publications](https://iho.int/en/s-100-based-product-specifications) - Consult S-97 when developing a product specification and S-98 for interoperability in navigational systems.
+- [IEC 63173-2 (SECOM)](https://webstore.iec.ch/en/publication/64543) - Reference for secure exchange and communication of maritime information.
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for how to add entries and [CURATION.md](CURATION.md) for inclusion criteria and editorial decisions.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for submission guidelines. When proposing a catalogue update, link the publisher's edition record and identify the product specification, FC and PC editions separately.
