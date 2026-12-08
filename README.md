@@ -36,35 +36,51 @@ Phases follow [IHO Roadmap Annex 2, Table A (July 2025)](https://iho.int/uploads
 **Route monitoring**
 
 - **S-101** Electronic Navigational Chart
-  - [Ed. 2.1.0](https://registry.iho.int/testbed/view.do?category=product_ID&domainS=ALL&idx=234&product_ID=S-101&statusS=ALL) · FC 2.1.0 · PC 2.1.0 · S-100 5.2.0.
-  - [Ed. 2.0.0](https://registry.iho.int/productspec/view.do?category=product_ID&domainS=ALL&idx=214&product_ID=S-101&statusS=5) · FC 2.0.0 · PC 2.0.0 · S-100 5.2.0.
-  - [Ed. 1.2.0](https://registry.iho.int/productspec/view.do?idx=203) · FC 1.2.3 · PC 1.2.3 · S-100 5.1.0 (testing).
-  - GitHub · [Specification](https://github.com/iho-ohi/S-101-Product-Specification-Development) · [Documentation & FC](https://github.com/iho-ohi/S-101-Documentation-and-FC) · [PC](https://github.com/iho-ohi/S-101_Portrayal-Catalogue) · [Validation](https://github.com/iho-ohi/S-101-Validation) · [Test data](https://github.com/iho-ohi/S-101-Test-Datasets)
+  - **Editions**
+    - [Ed. 2.1.0](https://registry.iho.int/testbed/view.do?category=product_ID&domainS=ALL&idx=234&product_ID=S-101&statusS=ALL) — FC 2.1.0, PC 2.1.0 (S-100 5.2.0)
+    - [Ed. 2.0.0](https://registry.iho.int/productspec/view.do?category=product_ID&domainS=ALL&idx=214&product_ID=S-101&statusS=5) — FC 2.0.0, PC 2.0.0 (S-100 5.2.0)
+    - [Ed. 1.2.0](https://registry.iho.int/productspec/view.do?idx=203) — FC 1.2.3, PC 1.2.3 (S-100 5.1.0, testing)
+  - **GitHub**
+    - [Product specification](https://github.com/iho-ohi/S-101-Product-Specification-Development)
+    - [Documentation and feature catalogue](https://github.com/iho-ohi/S-101-Documentation-and-FC)
+    - [Portrayal catalogue](https://github.com/iho-ohi/S-101_Portrayal-Catalogue)
+    - [Validation checks](https://github.com/iho-ohi/S-101-Validation)
+    - [Test datasets](https://github.com/iho-ohi/S-101-Test-Datasets)
   - [S-65 conversion guidance](https://iho.int/en/standards-and-specifications)
-  - [S-57 → S-101 (Annex B, for S-101 Ed. 2.1.0)](https://iho.int/uploads/user/pubs/standards/s-65/S-65%20Annex%20B_Ed%202.1.0_FINAL.pdf)
-  - [S-101 → S-57 (Annex C, for implementation and testing)](https://iho.int/uploads/user/pubs/standards/s-65/S-65%20Annex%20C_Ed%201.0.0_FINAL.pdf).
+    - [S-57 → S-101 (Annex B, for S-101 Ed. 2.1.0)](https://iho.int/uploads/user/pubs/standards/s-65/S-65%20Annex%20B_Ed%202.1.0_FINAL.pdf)
+    - [S-101 → S-57 (Annex C, for implementation and testing)](https://iho.int/uploads/user/pubs/standards/s-65/S-65%20Annex%20C_Ed%201.0.0_FINAL.pdf).
 - **S-102** Bathymetric Surface
-  - [Ed. 3.0.0](https://registry.iho.int/productspec/view.do?idx=215&product_ID=S-102) · FC 3.0.0 · PC 3.0.0 · S-100 5.2.0.
-  - GitHub · [Specification](https://github.com/iho-ohi/S-102-Product-Specification) · [PC](https://github.com/iho-ohi/S-102-Portrayal-Catalogue)
+  - [Ed. 3.0.0](https://registry.iho.int/productspec/view.do?idx=215&product_ID=S-102) — FC 3.0.0, PC 3.0.0 (S-100 5.2.0)
+  - **GitHub**
+    - [Product specification](https://github.com/iho-ohi/S-102-Product-Specification)
+    - [Portrayal catalogue](https://github.com/iho-ohi/S-102-Portrayal-Catalogue)
   - [NOAA S-102 data on AWS](https://registry.opendata.aws/noaa-s102/) - Bathymetric surfaces in HDF5 for U.S. waters and the Great Lakes.
 - **S-104** Water Level Information for Surface Navigation
-  - [Ed. 2.0.0](https://registry.iho.int/productspec/view.do?category=product_ID&domainS=ALL&idx=209&product_ID=S-104&statusS=5) · FC 2.0.0 · PC not defined (water level adjustment) · S-100 5.2.0.
-  - GitHub · [Specification](https://github.com/iho-ohi/S-104-Product-Specification-Development) · [Working group](https://github.com/iho-ohi/TWCWG)
+  - [Ed. 2.0.0](https://registry.iho.int/productspec/view.do?category=product_ID&domainS=ALL&idx=209&product_ID=S-104&statusS=5) — FC 2.0.0, no PC for water level adjustment (S-100 5.2.0)
+  - **GitHub**
+    - [Product specification](https://github.com/iho-ohi/S-104-Product-Specification-Development)
+    - [Working group](https://github.com/iho-ohi/TWCWG)
   - [NOAA S-104 data on AWS](https://registry.opendata.aws/noaa-s104/) - Static collection of water-level forecast tiles in HDF5.
 - **S-111** Surface Currents
-  - [Ed. 2.0.0](https://registry.iho.int/productspec/view.do?category=product_ID&domainS=ALL&idx=210&product_ID=S-111&statusS=5) · FC 2.0.0 · PC 2.0.0 · S-100 5.2.0.
-  - GitHub · [Specification](https://github.com/iho-ohi/S-111-Product-Specification-Development) · [Working group](https://github.com/iho-ohi/TWCWG)
+  - [Ed. 2.0.0](https://registry.iho.int/productspec/view.do?category=product_ID&domainS=ALL&idx=210&product_ID=S-111&statusS=5) — FC 2.0.0, PC 2.0.0 (S-100 5.2.0)
+  - **GitHub**
+    - [Product specification](https://github.com/iho-ohi/S-111-Product-Specification-Development)
+    - [Working group](https://github.com/iho-ohi/TWCWG)
   - [NOAA S-111 data on AWS](https://registry.opendata.aws/noaa-s111/) - Surface-current forecast tiles in HDF5.
 - **S-124** Navigational Warnings
-  - [Ed. 2.0.0](https://registry.iho.int/productspec/view.do?category=product_ID&domainS=ALL&idx=218&product_ID=S-124&statusS=5) · FC 2.0.0 · PC 2.0.0 · S-100 5.2.0.
-  - GitHub · [Specification](https://github.com/iho-ohi/S-124-Product-Specification-Development)
+  - [Ed. 2.0.0](https://registry.iho.int/productspec/view.do?category=product_ID&domainS=ALL&idx=218&product_ID=S-124&statusS=5) — FC 2.0.0, PC 2.0.0 (S-100 5.2.0)
+  - [Specification on GitHub](https://github.com/iho-ohi/S-124-Product-Specification-Development)
 - **S-129** Under Keel Clearance Management
-  - [Ed. 2.0.0](https://registry.iho.int/productspec/view.do?category=product_ID&domainS=ALL&idx=219&product_ID=S-129&statusS=5) · FC 2.0.0 · PC 2.0.0 · S-100 5.2.0.
-  - GitHub · [Specification](https://github.com/iho-ohi/S-129-Product-Specification-Development) · [Project team issues](https://github.com/iho-ohi/S-129-Project_Team_Workspace)
+  - [Ed. 2.0.0](https://registry.iho.int/productspec/view.do?category=product_ID&domainS=ALL&idx=219&product_ID=S-129&statusS=5) — FC 2.0.0, PC 2.0.0 (S-100 5.2.0)
+  - **GitHub**
+    - [Product specification](https://github.com/iho-ohi/S-129-Product-Specification-Development)
+    - [Project team issues](https://github.com/iho-ohi/S-129-Project_Team_Workspace)
 
 ### Phase 2
 
-**Route planning** · Includes the Phase 1 products above.
+**Route planning**
+
+Includes the Phase 1 products above.
 
 - **S-122** Marine Protected Areas (Ed. 2.0.0). [Specification](https://github.com/iho-ohi/S-122-Product-Specification-Development)
 - **S-123** Marine Radio Services (Ed. 2.0.0). [Specification](https://github.com/iho-ohi/S-123-Product-Specification-Development)
@@ -76,20 +92,24 @@ Phases follow [IHO Roadmap Annex 2, Table A (July 2025)](https://iho.int/uploads
 
 ### Phase 3
 
-**Route planning** · Includes Phase 1 products. Annex 2 gives no fixed development timeline for these additional products.
+**Route planning**
+
+Includes Phase 1 products. Annex 2 gives no fixed development timeline for these additional products.
 
 - **S-126** Marine Physical Environment. [Specification](https://github.com/iho-ohi/S-126-Product-Specification-Development)
 - **S-413** Marine Weather and Wave Conditions (WMO).
 - **S-414** Marine Weather and Wave Observations (WMO).
 
-[WMO S-41X series repository](https://github.com/wmo-im/S-41X-PS) · [Product development status](https://community.wmo.int/site/knowledge-hub/programmes-and-initiatives/marine-services/s-41x).
+- [WMO S-41X series repository](https://github.com/wmo-im/S-41X-PS)
+- [Product development status](https://community.wmo.int/site/knowledge-hub/programmes-and-initiatives/marine-services/s-41x)
 
 ### Critical framework
 
 - **IHO Geospatial Information Registry** - Reference registers for S-100 concepts and portrayal items.
 - **S-98** S-100 ECDIS and Interoperability Specification. [Specification](https://github.com/iho-ohi/S-98-Product-Specification-Development)
 - [S-100 Universal Hydrographic Data Model](https://iho.int/en/s-100-universal-hydrographic-data-model) - Common framework for all products. [Standard development](https://github.com/iho-ohi/S-100-Standard-Development).
-  - XML schemas · [Published schemas](https://schemas.s100dev.net/) · [Pre-release schemas for review and testing](https://staging.s100dev.net/).
+  - [Published XML schemas](https://schemas.s100dev.net/)
+  - [Pre-release XML schemas for review and testing](https://staging.s100dev.net/)
 - **S-128** Catalogue of Nautical Products (Ed. 2.0.0). [Specification](https://github.com/iho-ohi/S-128-Product-Specification-Development)
 - **S-158:xxx** Validation checks by product. [Validation development](https://github.com/iho-ohi/S-100-Validation-Checks).
 - **S-164** Test data sets for S-100 ECDIS type approval. [Test datasets and manual](https://github.com/iho-ohi/S-164-Sub-Group)
@@ -97,10 +117,14 @@ Phases follow [IHO Roadmap Annex 2, Table A (July 2025)](https://iho.int/uploads
 ### Other products
 
 - **S-121** Maritime Limits and Boundaries (Ed. 1.0.0). [Registry record](https://registry.iho.int/productspec/view.do?idx=177&product_ID=S-121).
-- **S-130** Polygonal Demarcations of Global Sea Areas (Ed. 2.0.0). [Specification](https://github.com/iho-ohi/S-130-Product-Specification) · [Project team](https://github.com/iho-ohi/S130PT)
+- **S-130** Polygonal Demarcations of Global Sea Areas (Ed. 2.0.0).
+  - [Specification](https://github.com/iho-ohi/S-130-Product-Specification)
+  - [Project team](https://github.com/iho-ohi/S130PT)
 - **S-201** Aids to Navigation Information (Ed. 2.0.0). [IALA revision discussions](https://github.com/IALA-IGO/S-201_AtoN-Information)
 - **S-211** Port Call Message Format. [IALA product page](https://www.iala.int/technical/data-modelling/iala-s-200-development-status/s-211/).
-- **S-421** Route Plan (Ed. 1.0.0). [IEC publication](https://webstore.iec.ch/en/publication/32931) · [Community Java implementation](https://github.com/ChristianDenker/s421).
+- **S-421** Route Plan (Ed. 1.0.0).
+  - [IEC publication](https://webstore.iec.ch/en/publication/32931)
+  - [Community Java implementation](https://github.com/ChristianDenker/s421)
 
 ## Viewers
 
